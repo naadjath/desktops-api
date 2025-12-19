@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ea85d2, #e07ecb);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app {
+  background: white;
+  width: 900px;
+  height: 500px;
+  display: flex;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.left {
+  flex: 1;
+  background: linear-gradient(135deg, #d59cba, #d12c9a);
+  color: white;
+  padding: 60px;
+}
+
+.left h1 {
+  font-size: 48px;
+  line-height: 1.1;
+}
+
+.left p {
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+.right {
+  flex: 1;
+  padding: 50px;
+}
+
+.tabs {
+  display: flex;
+  margin-bottom: 30px;
+}
+
+.tabs button {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  background: #eee;
+  font-weight: bold;
+}
+
+.tabs .active {
+  background: #ec6ac3;
+  color: white;
+}
+
+.box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.box button {
+  width: 100%;
+  padding: 12px;
+  background: #b35486;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+#dashboard ul {
+  margin-top: 15px;
+}
+
+#dashboard li {
+  padding: 8px;
+  background: #f2f2f2;
+  margin-bottom: 5px;
+  border-radius: 6px;
+}
+
+.logout {
+  margin-top: 15px;
+  background: #c9339c;
+}

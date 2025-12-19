@@ -1,13 +1,21 @@
-const db = require('../config/database');
+// models/Desktop.js
+const { DataTypes } = require('sequelize');
+const sequelize = require('../config/database');
 
-exports.getAll = callback => {
-  db.query('SELECT * FROM desktops', callback);
-};
+const Desktop = sequelize.define('Desktop', {
+  name: {
+    type: DataTypes.STRING,
+    allowNull: false
+  },
+  os: {
+    type: DataTypes.STRING,
+    allowNull: false
+  },
+  cpu: {
+    type: DataTypes.STRING,
+    allowNull: false
+  }
+});
 
-exports.create = (name, os, cpu, callback) => {
-  db.query(
-    'INSERT INTO desktops (name, os, cpu) VALUES (?, ?, ?)',
-    [name, os, cpu],
-    callback
-  );
-};
+module.exports = Desktop;
+
