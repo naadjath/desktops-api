@@ -6,7 +6,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #ea85d2, #e07ecb);
+  background: linear-gradient(135deg, #fea3d9, #fc86da);
   height: 100vh;
   display: flex;
   align-items: center;
@@ -25,7 +25,7 @@ body {
 
 .left {
   flex: 1;
-  background: linear-gradient(135deg, #d59cba, #d12c9a);
+  background: linear-gradient(135deg, #f687c2, #dd3ea8);
   color: white;
   padding: 60px;
 }
@@ -100,5 +100,5 @@ body {
 
 .logout {
   margin-top: 15px;
-  background: #c9339c;
+  background: #b64f97;
 }
